@@ -1,0 +1,96 @@
+/* styles/LeadList.css */
+
+.lead-container {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.lead-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.lead-header h2 {
+  font-size: 1.8rem;
+  color: #111827;
+  margin: 0;
+}
+
+/* New Lead Button */
+.new-lead-btn {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(to right, #7c3aed, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.new-lead-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Table */
+.lead-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.lead-table thead {
+  background: #f3f4f6;
+}
+
+.lead-table th {
+  text-align: left;
+  padding: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.lead-table td {
+  padding: 0.9rem;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.lead-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* No data */
+.no-data {
+  text-align: center;
+  padding: 1.5rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .lead-container {
+    padding: 1rem;
+  }
+
+  .lead-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .new-lead-btn {
+    width: 100%;
+  }
+}
